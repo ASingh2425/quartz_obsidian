@@ -1,0 +1,36 @@
+The **“You think you’re fine, but you’re not really fine”** meme comes from an emotional interview clip of **Hilary Duff**in a 2011 episode of _Good Morning America_, where she says, _“It’s fine, I’m fine, everything’s fine”_ in a shaky voice. The meme format, however, became more popularized using a remix of **The Script’s** song _“Breakeven”_ with the lyrics _“I’m still alive but I’m barely breathing”_ or versions saying _“You think you’re fine, but you’re not really fine.”_
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[[SKIBIDY TOILET]]

@@ -1,0 +1,36 @@
+The **“That’s What She Said”** meme is a classic joke format that turns an innocent or ordinary statement into a sexual innuendo. It was popularised by _The Office (US)_, where the character Michael Scott frequently used it for comedic effect. The meme typically works by having someone say something that could be interpreted suggestively, followed by the punchline: “That’s what she said!” Over time, it became a staple of internet humour, appearing in social media posts, TikToks, Reddit threads, and meme compilations. Its appeal lies in its simplicity and timing, adding a quick, playful, and often intentionally cringy layer of humour to everyday conversations.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[[HELL NAAH]][[THAT'S WHY HE'S THE GOAT]][[BRUUUHHH]]

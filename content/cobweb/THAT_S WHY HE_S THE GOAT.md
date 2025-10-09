@@ -1,0 +1,33 @@
+The **“That’s Why He’s the GOAT”** meme is a reaction meme used to praise someone for an impressive, clever, or hilarious action. “GOAT” stands for **“Greatest of All Time”**, and the meme usually accompanies clips, images, or posts showing someone doing something exceptionally smart, funny, or unexpected. It’s often used humorously to exaggerate admiration, highlighting the person’s skill, wit, or audacity in a particular moment. Popular on platforms like TikTok, Twitter, and Instagram, the meme emphasizes **recognition, respect, and playful exaggeration** for someone’s standout moment.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[[AMONG US]][[THAT'S WHAT SHE SAID]]
