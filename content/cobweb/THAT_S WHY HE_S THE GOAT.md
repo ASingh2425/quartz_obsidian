@@ -30,4 +30,4 @@ The **“That’s Why He’s the GOAT”** meme is a reaction meme used to pra
 
 
 
-[[AMONG US]][[THAT'S WHAT SHE SAID]]
+[[AMONG US]] [[THAT_S WHAT SHE SAID]]
